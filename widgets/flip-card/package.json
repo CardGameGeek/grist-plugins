@@ -1,0 +1,22 @@
+{
+  "name": "@cardgamegeek/grist-widget-flip-card",
+  "description": "Flippable card to view multiple attachments",
+  "homePage": "https://github.com/cardgamegeek/grist-plugins",
+  "version": "0.0.1",
+  "grist": {
+    "name": "Flip Card Widget",
+    "url": "https://gristlabs.github.io/grist-widget/drop-down/index.html",
+    "widgetId": "@cardgamegeek/grist-widget-flip-card",
+    "published": true,
+    "accessLevel": "full",
+    "renderAfterReady": true,
+    "description": "Flippable card to view multiple attachments",
+    "authors": [
+      {
+        "name": "Ben Thicmaw",
+        "url": "https://github.com/benthicmaw"
+      }
+    ],
+    "isGristLabsMaintained": false
+  }
+}
